@@ -1,0 +1,201 @@
+id	language	family	style	line	section samples
+001	en	Country	Honky Tonk	3	Intro / Verse 1 / Chorus / Guitar Lick / Verse 2 / Guitar Solo / Bridge
+002	en	R&B	Contemporary R&B	11	Intro: Vocal Ad-libs / Verse 1 / Pre-Chorus / Vocal Ad-libs / Verse 2 / Chorus / Bridge
+003	en	Reggae / Ska / Dancehall	Reggae	19	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo 1 / Verse 2 / Guitar Solo 2
+004	en	Regional Music	Northern American Music	27	Intro / Verse 1 / Chorus / Guitar Solo / Verse 2 / Bridge / Outro
+005	en	Gospel	Gospel	35	Intro / vocalizing / Verse 1 / Chorus / Instrumental Break / Verse 2 / Bridge
+006	en	Blues	Electric Blues	43	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2 / Bridge
+007	en	Rock	Hard Rock	51	Intro / Verse 1 / Chorus / Guitar Riff / Verse 2 / Guitar Solo / Bridge
+008	en	Pop	Pop Rock	59	Intro / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Verse 2 / Guitar Solo
+009	en	Jazz	Jazz	67	Intro: Arpeggiated Synth / Verse 1 / Chorus: Choir / Verse 2 / Pre-Chorus / Chorus / Bridge: Choir & Lead Voc
+010	en	New Age	New Age	75	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Outro
+011	en	Folk	Traditional Folk Music	83	Intro / Piano playing / Male vocal ad-libs: Mmm- / Layered backing vocals:  / Male vocal ad-libs: Ahhh / Verse 1 / Pre-Chorus
+012	en	Electronic	Synthpop	91	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Guitar Solo
+013	en	Metal	Progressive Metal	99	Intro / Full Band Enters with Gu / Verse 1 / Guitar Solo / Verse 2 / Pre-Chorus / Chorus
+014	en	Classical Music	Western Classical Music	107	Intro: Piano & Cello / Spoken Word: Male Vocal / Verse 1: Male Vocal / Pre-Chorus: Male Vocal / Chorus: Male Vocal / Saxophone Solo / Verse 2: Female Vocal
+015	en	Ambient	Dark Ambient	115	Intro / Verse 1 / Chorus / Scream / Guitar Solo / Verse 2 / Bridge
+016	en	Darkwave	Darkwave	123	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo 1 / Verse 2 / Guitar Solo 2
+017	en	Musical Theatre and Entertainment	Cabaret	131	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Breakdown
+018	en	Singer-Songwriter	Singer-Songwriter	139	Intro: Acoustic Guitar & / Verse 1: Male Vocal / Verse 2: Female Vocal / Pre-Chorus: Male Vocal / Chorus: Layered Male & F / Verse 3: Female Vocal / Verse 4: Male Vocal
+019	en	Punk	Hardcore [Punk]	147	Intro / Guitar Riff Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2
+020	en	Hip Hop	Trap	155	Intro / Clean Guitar / Vocalizations / Verse 1 / Pre-Chorus / Chorus / Verse 2
+021	en	Dance	Disco	163	Intro / Synth brass melody / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge
+022	en	Easy Listening	Easy Listening	171	Intro / Verse 1 / Verse 2 / Chorus / Instrumental Break / Verse 3 / Bridge
+023	en	Industrial & Noise	Post-Industrial	179	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2 / Bridge
+024	en	Psychedelia	Stoner Rock	187	Intro / Verse 1 / Chorus / Verse 2 / Bridge / Guitar Solo / Verse 3
+025	en	Ambient Pop	Ambient Pop	195	Intro: Piano & Ethereal  / Verse 1 / Pre-Chorus / Chorus / Post-Chorus: Piano & Eth / Verse 2 / Bridge: Piano & Ethereal
+026	en	Spoken Word	Spoken Word	203	Intro: Spoken Word over  / Chorus: Lead Vocal & Cho / Verse 1 / Pre-Chorus / Verse 2 / Bridge / Outro
+027	en	Easy Listening	Easy Listening	211	Intro / Verse 1 / Chorus / Spoken Word / Verse 2 / Bridge / Verse 3
+028	en	Marching Band	Marching Band	219	Intro / Full Band Enters / Verse 1 / Chorus / Verse 2 / Bridge / Guitar Solo & Vocalizati
+029	en	Dark Cabaret	Dark Cabaret	227	Intro / Verse 1 / Chorus / Guitar Solo / Verse 2 / Bridge / Instrumental Break
+030	en	Country	Bluegrass	235	Intro / Verse 1 / Chorus / Instrumental / Verse 2 / Bridge / Outro
+031	en	R&B	R&B	243	Intro: Ethereal female v / Instrumental Drop / Verse 1 / Chorus / Verse 2 / Bridge / Chant Section
+032	en	Reggae / Ska / Dancehall	Reggae / Ska / Dancehall	251	Intro / laughing / Instrumental Break with  / Verse 1 / Chorus / Verse 2 / Bridge / Breakdown
+033	en	Regional Music	Asian Music	259	Intro / Guitar riff intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Guitar Solo
+034	en	Gospel	Gospel	267	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Bridge
+035	en	Blues	Blues	275	Intro / Guitar Riff Intro / Verse 1 / Chorus / Guitar Solo 1 / Verse 2 / Bridge
+036	en	Rock	Glam Rock	283	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Riff / Verse 2 / Guitar Solo
+037	en	Pop	Pop	291	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Bridge
+038	en	Industrial & Noise	Post-Industrial	299	Intro: Ethereal Female V / Verse 1: Female Vocal / Pre-Chorus: Female Vocal / Chorus: Female Vocal / Verse 2: Male Vocal / Guitar Solo / Bridge: Female Vocal
+039	en	New Age	Celtic New Age	307	Intro / Verse 1 / Chorus / Instrumental Break / Verse 2 / Instrumental Solo / Bridge
+040	en	Folk	Contemporary Folk	315	Intro / Verse 1 / Male Vocal / Female Vocal / Chorus / Verse 2 / Bridge
+041	en	Electronic	Vapor	323	Intro / Verse 1 / Chorus / Instrumental Break / Verse 2 / Saxophone Solo / Bridge
+042	en	Metal	Metalcore	331	Intro / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Verse 2 / Guitar Solo
+043	en	Classical Music	Southeast Asian Classical Music	339	Intro / Ethereal vocalizations / whispered / Verse 1 / Chorus / Post-Chorus / Verse 2
+044	en	Ambient	Ambient	347	Intro: Ethereal female v / Verse 1 / Verse 2 / Pre-Chorus / Chorus / Guitar Solo / Bridge: Layered Vocals
+045	en	Darkwave	Darkwave	355	Intro: Ethereal vocaliza / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Guitar Solo
+046	en	Musical Theatre and Entertainment	Musical Theatre and Entertainment	363	Intro: Layered Vocal Har / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Saxophone Solo
+047	en	Singer-Songwriter	Singer-Songwriter	371	Intro / Verse 1 / Chorus / Instrumental / Verse 2 / Bridge / Outro
+048	en	Punk	Punk Rock	379	Intro / Verse 1 / Chorus / Verse 2 / Bridge / Breakdown / Outro
+049	en	Hip Hop	Pop Rap	387	Intro: Female Vocal Ad-l / Verse 1: Male Rap / Pre-Chorus: Female Vocal / Chorus: Male & Female Vo / Post-Chorus: Female Voca / Verse 2: Male Rap / Pre-Chorus: Male Vocal
+050	en	Dance	Dance-Pop	395	Intro / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Verse 2 / Bridge
+051	zh	Pop	Pop	403	Intro / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Guitar Solo / Bridge
+052	zh	Folk	Contemporary Folk	411	Intro / Verse 1 / Chorus / Guitar Solo 1 / Verse 2 / Guitar Solo 2 / Outro
+053	zh	R&B	R&B	419	Intro / Vocalizing / Verse 1 / Chorus / Bridge / Verse 2 / Outro
+054	zh	Punk	Punk Rock	427	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2 / Bridge
+055	zh	Reggae / Ska / Dancehall	Ska	435	Intro / Saxophone solo / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge
+056	zh	Classical Music	Western Classical Music	443	Intro: Piano & Strings / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Guitar Solo / Bridge
+057	zh	Blues	Blues	451	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2 / Bridge
+058	zh	Electronic	Synthwave	459	Intro / Synth arpeggio and drum  / Verse 1 / Chorus / Instrumental Break / Verse 2 / Guitar Solo
+059	zh	Regional Music	Northern American Music	467	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Outro
+060	zh	Dance	Dance	475	Intro / Verse 1 / Verse 2 / Pre-Chorus / Chorus / Verse 3 / Verse 4
+061	zh	Country	Country	483	Intro: Acoustic Guitar & / Verse 1 / Chorus / Verse 2 / Bridge / Outro: Acoustic Guitar &
+062	zh	Gospel	Gospel	491	Intro / humming / Verse 1 / Chorus / Guitar Riff / Verse 2 / Guitar Solo
+063	zh	Rock	Rock & Roll	499	Intro / Verse 1 / Chorus / Guitar Riff / Verse 2 / Bridge / Guitar Solo
+064	zh	Jazz	Jazz	507	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Outro
+065	ja	Metal	Symphonic Metal	515	Intro / Full Band Enters / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Bridge
+066	ja	Gospel	Gospel	523	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Bridge
+067	ja	Rock	Hard Rock	531	Intro / Guitar Riff / Guitar Solo 1 / Verse 1 / Pre-Chorus / Chorus / Guitar Solo 2
+068	ja	Dance	Disco	539	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Bridge
+069	ja	Pop	Pop	547	Intro: Strings & Piano / Verse 1 / Chorus / Verse 2 / Guitar Solo / Bridge / Pre-Chorus
+070	ja	R&B	R&B	555	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Instrumental Break with  / Bridge
+071	ja	Country	Country Pop	563	Intro / Full Band Enters / Verse 1 / Pre-Chorus / Chorus / Bridge / Guitar Solo
+072	ja	Reggae / Ska / Dancehall	Reggae	571	Intro / Verse 1 / Chorus / Guitar Solo / Verse 2 / Bridge / Verse 3
+073	ja	Electronic	Synthwave	579	Intro / Verse 1 / Chorus / Instrumental Break / Verse 2 / Guitar Solo / Bridge
+074	ja	Classical Music	Western Classical Music	587	Intro: Ethereal female v / Orchestral swell and gui / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2
+075	ko	Pop	Pop Rock	595	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2 / Bridge
+076	ko	Punk	Punk Rock	603	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Bridge
+077	ko	Metal	Power Metal	611	Intro: Orchestral String / Guitar Riff Intro / Verse 1 / Chorus / Guitar Riff / Verse 2 / Guitar Solo
+078	ko	Electronic	Synthpop	619	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Outro
+079	ko	Reggae / Ska / Dancehall	Ska	627	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Outro
+080	ko	Psychedelia	Psychedelic Rock	635	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo 1 / Verse 2 / Guitar Solo 2
+081	ko	Rock	Alternative Rock	643	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Riff Interlude / Verse 2 / Guitar Solo
+082	ko	Regional Music	Asian Music	651	Intro / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Bridge / Outro
+083	ko	R&B	Funk	659	Intro / Verse 1 / Chorus / Post-Chorus / Verse 2 / Bridge / Outro
+084	ko	Country	Traditional Country	667	Intro: Piano & Strings / Verse 1 / Chorus / Verse 2 / Bridge / Outro / Piano fades out
+085	es	Regional Music	Hispanic Music	675	Intro / Verse 1 / Chorus / Verse 2 / Bridge / Outro
+086	es	Pop	Pop Rock	683	Intro / Full Band Enters / Verse 1 / Verse 2 / Chorus / Bridge / Guitar Solo
+087	es	Electronic	Synthpop	691	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Outro
+088	es	Jazz	Big Band	699	Intro: Piano & Strings / Verse 1 / Instrumental Break: Bras / Verse 2 / Pre-Chorus / Chorus / Verse 3
+089	es	Punk	Post-Punk	707	Intro / Full Band Enters with He / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge
+090	es	Dance	Dance-Pop	715	Intro / Instrumental Break / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Verse 2
+091	es	Rock	Progressive Rock	723	Intro / Verse 1 / Chorus / Guitar Riff / Verse 2 / Guitar Solo / Bridge
+092	es	Country	Country	731	Intro / Verse 1 / Chorus / Guitar Solo / Verse 2 / Bridge / Outro
+093	es	Hip Hop	Trap	739	Intro: Acoustic Guitar / Verse 1 / Chorus / Verse 2
+094	pt	Hip Hop	Christian Hip Hop	747	Intro / Verse 1: Male Vocal / Chorus: Female Vocal / Verse 2: Male Vocal / Bridge: Female Vocal & M / Pre-Chorus: Female Vocal / Outro: Male Vocal
+095	pt	Regional Music	Northern American Music	755	Intro / Verse 1 / Chorus / Instrumental Break / Verse 2 / Guitar Solo / Outro
+096	pt	Metal	Progressive Metal	763	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Interlude / Verse 2 / Guitar Solo
+097	pt	Pop	Pop Rock	771	Intro / Male Vocal / Guitar Riff Intro / Verse 1 / Verse 2 / Pre-Chorus / Chorus
+098	pt	Gospel	Gospel	779	Intro / Full Band Enters with Gu / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Verse 2
+099	pt	Blues	Soul Blues	787	Intro / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Verse 2 / Bridge
+100	pt	R&B	R&B	795	Intro: Piano & Vocal Ad- / Verse 1 / Pre-Chorus / Chorus / Vocal Ad-libs / Verse 2 / Bridge
+101	pt	Electronic	Synthpop	803	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar & Synth Solo / Verse 2 / Outro
+102	fr	Dance	Electronic Dance Music	811	Intro / Verse 1 / Pre-Chorus / Verse 2 / Chorus / Instrumental Break / Bridge
+103	fr	Jazz	Jazz Fusion	819	Intro / Verse 1 / Chorus / Guitar Interlude / Verse 2 / Bridge / Guitar Solo
+104	fr	Regional Music	European Music	827	Intro / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Verse 2 / Vocal Ad-libs & Guitar S
+105	fr	Blues	Electric Blues	835	Intro / Verse 1 / Chorus / Verse 2 / Guitar Solo / Bridge / Verse 3
+106	fr	Hip Hop	Arabesque Rap	843	Intro: Ethereal wordless / Verse 1 / Pre-Chorus / Chorus / Post-Chorus / Verse 2 / Bridge
+107	fr	Pop	French Pop	851	Intro / Verse 1 / Chorus / Verse 2 / Bridge / Outro / Instrumental fade out
+108	fr	Metal	Neoclassical Metal	859	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Guitar Solo
+109	fr	Electronic	Synthpop	867	Intro / Verse 1 / Chorus / Post-Chorus / Verse 2 / Bridge / Outro
+110	de	Hip Hop	Christian Hip Hop	875	Intro: Piano & Female Vo / Verse 1: Male Rap / Chorus: Female Vocal / Verse 2: Male Rap / Bridge: Male Rap / Chorus: Female Vocal wit / Outro: Female Vocal Ad-l
+111	de	Folk	Contemporary Folk	883	Intro / Verse 1 / Chorus / Instrumental / Verse 2 / Bridge / Outro
+112	de	Electronic	Synthwave	891	Intro / Synth arpeggio and beat  / Verse 1 / Chorus / Instrumental Break with  / Verse 2 / Bridge
+113	de	Jazz	Jazz	899	Intro: Cello and Piano / Verse 1: Male Vocal / Verse 2: Female Vocal / Chorus: Male & Female Du / Post-Chorus: Male & Fema / Instrumental Break: Cell / Bridge: Male & Female Du
+114	de	R&B	Rhythm & Blues	907	Intro / Brass fanfare / Verse 1 / Chorus / Post-Chorus / Verse 2 / Bridge
+115	de	Pop	Schlager	915	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Outro
+116	de	Regional Music	Northern American Music	923	Intro / Verse 1 / Verse 2 / Pre-Chorus / Chorus / Verse 3 / Outro
+117	de	Gospel	Gospel	931	Intro: Piano & Vocalizat / Verse 1 / Pre-Chorus / Chorus / Bridge / Verse 2 / Outro
+118	ru	R&B	Funk	939	Intro / Verse 1 / Guitar Lick / Verse 2 / Chorus / Guitar Solo / Bridge
+119	ru	Country	Country Pop	947	Intro: Piano & Ethereal  / Verse 1 / Pre-Chorus / Chorus / Post-Chorus: Ethereal Vo / Verse 2 / Bridge
+120	ru	Pop	Pop Rock	955	Intro / Verse 1 / Guitar Interlude / Chorus / Post-Chorus / Guitar Solo / Verse 2
+121	ru	Electronic	Synthwave	963	Intro: Ethereal vocaliza / Guitar Riff Intro / Verse 1 / Chorus / Post-Chorus / Guitar Solo / Verse 2
+122	ru	Dance	Disco	971	Intro / Synth riff and drum fill / Verse 1 / Chorus / Instrumental Break / Verse 2 / Bridge
+123	ru	Metal	Metal	979	Intro: Ethereal wordless / Verse 1 / Pre-Chorus / Bridge / Chorus / Post-Chorus: Wordless vo / Verse 2
+124	ru	Hip Hop	Trap	987	Intro: Ethereal vocaliza / Verse 1 / Chorus / Verse 2 / Bridge / Vocalizations / Outro
+125	it	Rock	AOR	995	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo 1 / Verse 2 / Bridge
+126	it	R&B	R&B	1003	Intro: Piano & Vocal Ad- / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Outro
+127	it	Metal	Power Metal	1011	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar fill / Verse 2 / Bridge
+128	it	Folk	Traditional Folk Music	1019	Intro: Female Vocal, Mel / Instrumental Drop / Chorus: Female Vocal / Verse 1: Female Vocal / Pre-Chorus: Female Vocal / Instrumental Break / Verse 2: Female Vocal
+129	it	Dance	Disco	1027	Intro / Verse 1 / Pre-Chorus / Chorus / Bridge / Instrumental Break / Verse 2
+130	th	R&B	Contemporary R&B	1035	Intro / Vocal run / Verse 1 / Chorus / Vocal Ad-libs & Instrume / Verse 2 / Bridge
+131	th	Country	Country	1043	Intro: Piano & Strings / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Outro
+132	th	Electronic	Synthwave	1051	Intro / Verse 1 / Verse 2 / Pre-Chorus / Chorus / Verse 3 / Guitar Solo
+133	th	Folk	Traditional Folk Music	1059	Intro / Verse 1 / Chorus / Guitar Interlude / Verse 2 / Guitar Solo / Outro
+134	th	Punk	Punk Rock	1067	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Guitar Solo / Bridge
+135	vi	Blues	Blues	1075	Intro / Full Band Enters -[Guita / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Guitar Solo
+136	vi	Regional Music	Hispanic Music	1083	Intro / Synth melody intro / Vocal ad-libs: Tay đưa t / Verse 1 / Pre-Chorus / Chorus / Verse 2
+137	vi	Rock	Rock	1091	Intro / Full Band Enters / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Bridge
+138	vi	Dance	Disco	1099	Intro / Vocal ad-libs: Haaaa, oo / Verse 1 / Chorus / Post-Chorus / Vocal Ad-libs / Instrumental Break
+139	vi	Hip Hop	Lo-Fi Hip Hop	1107	Intro: Flute Melody / whispered / Verse 1: Female Vocal / Chorus: Female Vocal / Verse 2: Male Rap / Bridge: Female Vocal / Instrumental Break: Flut
+140	id	Rock	Alternative Rock	1115	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Interlude / Verse 2 / Guitar Solo
+141	id	Pop	Pop Rock	1123	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Guitar Solo
+142	id	Classical Music	Western Classical Music	1131	Intro: Piano & Strings / Verse 1: Female Vocal / Verse 2: Male Vocal / Pre-Chorus: Female Vocal / Chorus: Duet / Post-Chorus: Duet / Instrumental Break: Elec
+143	id	Electronic	Synthpop	1139	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Bridge
+144	sv	Rock	Rock	1147	Intro / Verse 1 / Chorus / Verse 2 / Guitar Solo / Bridge / Outro
+145	pl	Metal	Symphonic Metal	1155	Intro: Orchestral String / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Guitar Solo
+146	ms	Metal	Power Metal	1163	Intro / Melodic Lead Guitar Solo / Verse 1 / Pre-Chorus / Chorus / Guitar Solo 1 / Verse 2
+147	uk	Punk	Punk Rock	1171	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Guitar Solo
+148	ro	Pop	Balkan Pop-Folk	1179	Intro: Male Vocal Alaap / Instrumental Break / Verse 1 / Pre-Chorus / Chorus / Instrumental Break with  / Verse 2
+149	tl	Rock	Alternative Rock	1187	Intro / Full Band Enters with Gu / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2
+150	hu	Rock	Hard Rock	1195	Intro / whispered / Guitar Solo Continues / Verse 1 / Guitar Interlude / Verse 2 / Chorus
+151	tr	Pop	Pop Rock	1203	Intro: Wordless Vocals & / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2 / Bridge
+152	da	Pop	Pop Rock	1211	Intro / Vocal ad-libs / Cello solo / Instrumental / Verse 1 / Chorus / Instrumental Break
+153	cs	Punk	Punk Rock	1219	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Outro
+154	hi	Dance	Electronic Dance Music	1227	Intro: Cello Solo / Verse 1 / Chorus / Instrumental Break: Cell / Verse 2 / Vocal run / Bridge
+155	nl	Rock	Acoustic Rock	1235	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Guitar Solo
+156	sr	Rock	Hard Rock	1243	Intro / Verse 1 / Pre-Chorus / Chorus / Guitar Solo / Verse 2 / Bridge
+157	af	Pop	Pop Rock	1251	Intro / Verse 1 / Pre-Chorus / Chorus / Instrumental Break / Verse 2 / Bridge
+158	bg	Rock	Hard Rock	1259	Intro / Verse 1 / Chorus / Guitar Solo 1 / Verse 2 / Bridge / Guitar Solo 2
+159	no	Rock	Rock	1267	Intro / Verse 1 / Pre-Chorus / Chorus / Verse 2 / Bridge / Synth arpeggio and vocal
+160	el	Dance	Electronic Dance Music	1275	Intro / Verse 1 / Chorus / Bridge / Instrumental Break / Instrumental Break with  / Outro
+161	instrumental	Country	Country	1283	Intro / Pause / A Section / Interlude / B Section / Breakdown / Climax
+162	instrumental	Electronic	Indietronica	1291	Intro / Call / Response / A Section / Interlude / B Section / Breakdown
+163	instrumental	R&B	Funk	1299	Intro / Groove A / Hook / Groove B / Sax Solo / Breakdown / Climax
+164	instrumental	Classical Music	Maqāmic Music	1307	Intro / Theme A / Interlude / Build / Battle Section / Breakdown / Climax
+165	instrumental	Punk	Punk Rock	1315	Intro / Verse 1 / Chorus / Verse 2 / Bridge / Final Chorus / Outro
+166	instrumental	Psychedelia	Psychedelic Rock	1323	Intro / A Section / B Section / Interlude / C Section / Return / Outro
+167	instrumental	Easy Listening	Easy Listening	1331	Intro / Theme A / Theme B / Refrain / Interlude / Outro
+168	instrumental	Ambient Pop	Ambient Pop	1339	Intro / A Section / B Section / Solo / Breakdown / Outro
+169	instrumental	Metal	Power Metal	1347	Intro / Verse 1 / Chorus / Verse 2 / Bridge / Final Chorus / Outro
+170	instrumental	Regional Music	Northern American Music	1355	Intro / Verse 1 / Refrain / Verse 2 / Breakdown / Final Push / Outro
+171	instrumental	Hip Hop	G-Funk	1363	Intro / Groove A / Hook / Groove B / Breakdown / Outro
+172	instrumental	Reggae / Ska / Dancehall	Reggae / Ska / Dancehall	1371	Intro / Groove A / Groove B / Riff Burst / Dub Break / Groove A Returns / Climax
+173	instrumental	Jazz	Afro-Jazz	1379	Intro / Verse A / Guitar Loop / Verse B / Breakdown / Return / Outro
+174	instrumental	Folk	Traditional Folk Music	1387	Intro / Verse 1 / Refrain / Verse 2 / Middle / Return / Outro
+175	instrumental	New Age	New Age	1395	Intro / Theme A / Groove / Theme B / Interlude / Build / Climax
+176	instrumental	Ambient	Ambient	1403	Intro / Theme / Lift / Wide Section / Interlude / Outro
+177	instrumental	Classical Music	Western Classical Music	1411	Intro / A Section / Theme / Build / Climax / Interlude / Final Crescendo
+178	instrumental	Electronic	Synthpop	1419	Intro / Verse 1 / Chorus / Sax Solo / Verse 2 / Bridge / Guitar Solo
+179	instrumental	R&B	Acid Jazz	1427	Intro / Verse 1 / Chorus / Verse 2 / Bridge / Outro
+180	instrumental	Industrial & Noise	Post-Industrial	1435	Intro / Build / Main Theme / Orchestral Swell / Breakdown / Climax / Outro
+181	instrumental	Ambient Pop	Ambient Pop	1443	Intro / Groove / A Section / B Section / Breakdown / Outro
+182	instrumental	Gospel	Gospel	1451	Intro / Verse 1 / Chorus / Verse 2 / Bridge / Final Chorus / Outro
+183	instrumental	Marching Band	Marching Band	1459	Fanfare / March A / Gag Break / March B / Chase / Curtain Call
+184	instrumental	Darkwave	Darkwave	1467	Intro / Build / Swell / Eruption / Peak / Breath / Second Peak
+185	instrumental	Country	Honky Tonk	1475	Intro / Verse / Groove / Break / Lift / Outro
+186	instrumental	Rock	Hard Rock	1483	Intro / Verse 1 / Chorus / Verse 2 / Organ Solo / Breakdown / Guitar Duel
+187	instrumental	Dance	Electronic Dance Music	1491	Intro / Build / Drop / Breakdown / Outro
+188	instrumental	Blues	Acoustic Blues	1499	Intro / Verse / Chorus / Crescendo / Outro
+189	instrumental	Punk	Hardcore [Punk]	1507	Intro / A Section / Build / Climax / Breakdown / Final Climax / Outro
+190	instrumental	Psychedelia	Psychedelic Soul	1515	Intro / Vamp A / Turn / Vamp B / Break / Final Vamp / Outro
+191	instrumental	Easy Listening	Easy Listening	1523	Intro / Theme A / Theme B / Interlude / Theme A Return / Bridge / Outro
+192	instrumental	Pop	Cambodian Pop	1531	Intro / Verse 1 / Chorus / Verse 2 / Bridge / Final Chorus / Outro
+193	instrumental	Metal	Neoclassical Metal	1539	Intro / Verse Riff / Theme / Staccato Section / Guitar Solo / Outro
+194	instrumental	Regional Music	Asian Music	1547	Intro / Verse 1 / Passage / Verse 2 / Interlude / Lift / Outro
+195	instrumental	Darkwave	Darkwave	1555	Intro / A Section / B Section / Build / Drop / Breakdown / Bridge
+196	instrumental	Reggae / Ska / Dancehall	Rocksteady	1563	Intro / A Section / B Section / Solo / Outro
+197	instrumental	Jazz	Jazz	1571	Intro / Head / Solo / Percussion Break / Head Return / Outro
+198	instrumental	Folk	Contemporary Folk	1579	Intro / Verse 1 / Chorus / Verse 2 / Breakdown / Solo / Final Chorus
+199	instrumental	New Age	Andean New Age	1587	Intro / Theme A / Hook / Pan Flute Solo / Breakdown / Final Hook / Outro
+200	instrumental	Ambient	Space Ambient	1595	Intro / Opening / Drift / Widening / Glow / Lift / Outro

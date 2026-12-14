@@ -1,0 +1,4 @@
+interface:
+  display_name: "ACE Music Flash Prompter"
+  short_description: "幅広いジャンルの曲案からACE Music V1 Flash用のCaptionや歌詞を作成"
+  default_prompt: "$ace-music-flash-prompter で、夜の海沿いを走る気分の軽快な80年代米国ポップスを、英語のCaptionだけで提案してください。"
