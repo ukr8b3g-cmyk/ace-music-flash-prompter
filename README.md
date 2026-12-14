@@ -17,6 +17,12 @@
 
 新しく作詞するほか、手持ちの歌詞を維持しながら、指定した曲の長さに合わせて Verse、Chorus、Bridge、Guitar Solo などの構成タグを追加できます。
 
+## 試聴
+
+[▶ 京橋 ― Kawaii Future Bass を聴く（MP3・約2分）](https://raw.githubusercontent.com/ukr8b3g-cmyk/ace-music-flash-prompter/main/samples/kyobashi-kawaii-future-bass.mp3) ｜ [音声ファイル](samples/kyobashi-kawaii-future-bass.mp3)
+
+手持ちの歌詞と120秒の指定から、このスキルでCaptionと構成タグ付きのLyricsを作り、ComfyUIでACE Music V1 Flashを使って生成しました。ベルの音と、サビのあとに弾むシンセが聴きどころです。
+
 ## 使ってみる
 
 1. GitHubの **Code → Download ZIP** から取得して展開します。
@@ -101,6 +107,12 @@ The skill draws on the [official prompting guide](https://github.com/ACE-Music/A
 Choose the era, instruments, playing techniques and recording texture independently. For example, try a 1970s Japanese singer-songwriter arrangement with the clarity of a modern studio recording.
 
 You can request original lyrics or supply your own. Give the skill a target duration and it can preserve your lines while adding tags such as Verse, Chorus, Bridge and Guitar Solo.
+
+### Listen
+
+[▶ Kyobashi — Kawaii Future Bass (MP3 · 2 min)](https://raw.githubusercontent.com/ukr8b3g-cmyk/ace-music-flash-prompter/main/samples/kyobashi-kawaii-future-bass.mp3) · [Audio file](samples/kyobashi-kawaii-future-bass.mp3)
+
+Given existing lyrics and a 120-second target, the skill prepared a caption and section tags. ACE Music V1 Flash rendered the song in ComfyUI. Listen for the bell hook and the bouncy synth chords after the chorus.
 
 ### Getting started
 
