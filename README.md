@@ -81,13 +81,14 @@ Melodic guitar rock with a warm, steady lead vocal in Japanese. The singer maint
 |資料|編曲例|聴きどころ|
 |---|---:|---|
 |[ポップスと一般ジャンル](skills/ace-music-flash-prompter/references/sound.md)|70|MTV時代のダンスポップ、AOR、ジャズ、カントリー、ブルース、ラテン、クラシック。踊れる低音と甘いハモリを選び分ける|
-|[日本の音楽](skills/ace-music-flash-prompter/references/japan.md)|78|昭和歌謡、演歌、ニューミュージック、シティポップ、J-POP、邦楽ロック、アニメの劇中バンド。津軽三味線の強い撥と小唄の爪弾きも書き分ける|
+|[日本の音楽](skills/ace-music-flash-prompter/references/japan.md)|88|昭和歌謡、演歌、ニューミュージック、シティポップ、J-POP、邦楽ロック、アニメの劇中バンド、ネット発の歌い手やVTuber。津軽三味線の強い撥と小唄の爪弾きも書き分ける|
 |[ギターとバンド](skills/ace-music-flash-prompter/references/rock.md)|64|60年代のサイケからパンク、グランジ、シューゲイザー、メタル、ミクスチャーへ。歌のフック、音程の濁り、長いソロのどれを前に出すか|
 |[ビートと電子音](skills/ace-music-flash-prompter/references/beats.md)|55|R&B、ラップ、ジャズヒップホップ、ハウス、エレクトロニカ、アンビエント、ゲーム音楽。拍を緩めてもピアノの音は澄んだままにできる|
+|[ポッドキャスト](skills/ace-music-flash-prompter/references/production.md#ポッドキャスト)|8|番組のオープニング、雑談・解説・実話のBGM、ひとり語り、対談、ジングル、エンディング。声を別録りする場合にも対応|
 
 [歌唱](skills/ace-music-flash-prompter/references/vocals.md)・[奏法](skills/ace-music-flash-prompter/references/instruments.md)・[年代と録音](skills/ace-music-flash-prompter/references/production.md)の資料も用意しました。参考アーティストの名前は、実際に聴かせたい音や演奏の説明に置き換えます。
 
-**編曲例267項目**は、組み合わせて使えるアイデアです。掲載外のスタイルも頼めます。「シティポップのコードをドラムンベースの上に」「ラップの直後に短い叫び、サビは長く伸ばす歌」のように、どの楽器や区間に何を任せるかを伝えると、狙いが明確になります。
+**編曲例285項目**は、組み合わせて使えるアイデアです。掲載外のスタイルも頼めます。「シティポップのコードをドラムンベースの上に」「ラップの直後に短い叫び、サビは長く伸ばす歌」のように、どの楽器や区間に何を任せるかを伝えると、狙いが明確になります。
 
 [スキル本体](skills/ace-music-flash-prompter/SKILL.md)から、必要に応じて[歌詞と構成](skills/ace-music-flash-prompter/references/arrangement.md)、[ComfyUIのプランとABC楽譜](skills/ace-music-flash-prompter/references/controls.md)、[公式200作例の索引](skills/ace-music-flash-prompter/references/examples.tsv)を参照します。索引は[公式データ](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/acemusic/data/examples.json)の28分類・88スタイルを収録し、構成タグは抜粋です。各ジャンルの生成精度や学習曲を示す資料ではありません。
 
@@ -172,12 +173,13 @@ At 120 BPM in 4/4, two minutes gives you 60 bars. Reserving 16 bars for the solo
 |Reference|Ideas|What to listen for|
 |---|---:|---|
 |[Pop and other genres](skills/ace-music-flash-prompter/references/sound.md)|70|MTV-era dance-pop, soft rock, jazz, country, blues, Latin styles and classical music. Choose a danceable bass line or close vocal harmonies.|
-|[Japanese music](skills/ace-music-flash-prompter/references/japan.md)|78|Showa-era pop, enka, New Music, city pop, J-pop, Japanese rock and anime bands. Contrast forceful Tsugaru shamisen strokes with gentle kouta fingerpicking.|
+|[Japanese music](skills/ace-music-flash-prompter/references/japan.md)|88|Showa-era pop, enka, New Music, city pop, J-pop, Japanese rock, anime bands, online singers and VTubers. Contrast forceful Tsugaru shamisen strokes with gentle kouta fingerpicking.|
 |[Guitars and bands](skills/ace-music-flash-prompter/references/rock.md)|64|Psychedelia, punk, grunge, shoegaze, metal and rap rock. Decide whether the listener remembers the sung hook, the clash of guitar notes or the closing solo.|
 |[Beats and electronics](skills/ace-music-flash-prompter/references/beats.md)|55|R&B, rap, jazz hip-hop, house, electronica, ambient and game scores. Keep the groove loose while preserving a clear piano sound.|
+|[Podcasts](skills/ace-music-flash-prompter/references/production.md#ポッドキャスト)|8|Openers, conversation beds, news, documentaries, solo narration, interviews, stings and outros. Choose between spoken lines and music for separately recorded voices.|
 
 Explore [vocals](skills/ace-music-flash-prompter/references/vocals.md), [playing techniques](skills/ace-music-flash-prompter/references/instruments.md) and [eras and production](skills/ace-music-flash-prompter/references/production.md). The skill translates artist references into descriptions of the sounds and performances you want to hear.
 
-The **267 arrangement ideas** are starting points. Try a style outside the tables, blend city pop chords with drum and bass, or switch from tightly phrased rap to a sustained sung chorus.
+The **285 arrangement ideas** are starting points. Try a style outside the tables, blend city pop chords with drum and bass, or switch from tightly phrased rap to a sustained sung chorus.
 
 The [skill](skills/ace-music-flash-prompter/SKILL.md) consults [lyrics and arrangement](skills/ace-music-flash-prompter/references/arrangement.md), [ComfyUI plans and ABC notation](skills/ace-music-flash-prompter/references/controls.md) and an [index of 200 official examples](skills/ace-music-flash-prompter/references/examples.tsv) as needed. The index covers 28 families and 88 style labels from the [official examples](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/acemusic/data/examples.json) and includes selected section tags. These counts describe the references. They do not measure generation quality or establish what music the model trained on.

@@ -1,6 +1,6 @@
 ---
 name: ace-music-flash-prompter
-description: "ACE Music V1 Flash / ACE Music Flash のジャンルを問わず、曲案や参考曲からComfyUI用のCaptionを作成・改善する。インスト、ジャンル融合、作詞・歌詞保持、指定秒数に合わせた構成タグ付け、ABC楽譜・プラン指定にも対応。ACE-Step 1.5や他の音楽モデル、一般の作詞依頼には自動適用しない。"
+description: "ACE Music V1 Flash / ACE Music Flash のジャンルを問わず、曲案や参考曲からComfyUI用のCaptionを作成・改善する。インスト、ポッドキャストの番組音楽・語り、ジャンル融合、作詞・歌詞保持、指定秒数に合わせた構成タグ付け、ABC楽譜・プラン指定にも対応。ACE-Step 1.5や他の音楽モデル、一般の作詞依頼には自動適用しない。"
 ---
 
 # ACE Music Flash Prompter
@@ -25,11 +25,11 @@ description: "ACE Music V1 Flash / ACE Music Flash のジャンルを問わず�
 
 - [歌唱](references/vocals.md)　声質、発声、音程、前ノリ・後ろノリ、声の人数と加工。
 - [奏法](references/instruments.md)　楽器の役割、伴奏から独奏への交代、編成。
-- [年代・録音・用途](references/production.md)　年代の組み合わせ、テレビ、CM、映像、ゲーム、ラジオ。
+- [年代・録音・用途](references/production.md)　年代の組み合わせ、テレビ、CM、映像、ゲーム、ラジオ。ポッドキャスター系・Podcastの依頼では「ポッドキャスト」を参照し、声込みの語りと後で声を重ねるBGMを区別する。
 
 - [一般ジャンルと音の表現](references/sound.md)　ポップス、米国のヒット曲、MTV、ジャズ、カントリー、クラシック、地域音楽、歌い方、録音、融合。
 - [ビートと電子音](references/beats.md)　R&B、ラップ、ファンク、ダンス、Kawaii Future Bass、アンビエント、映像、ゲーム。
-- [日本の音楽](references/japan.md)　歌謡、ニューミュージック、J-POP、邦楽ロック、劇中バンド、民謡、三味線ほか和楽器。
+- [日本の音楽](references/japan.md)　歌謡、ニューミュージック、J-POP、邦楽ロック、劇中バンド、ネット発のJ-POP（P丸様。のセリフと歌、歌い手、VTuberの独唱やデュエット）、民謡、三味線ほか和楽器。
 - [ギターとバンド](references/rock.md)　ロック全般、メタル、オルタナ、轟音、ミクスチャー。
 - [歌詞と構成](references/arrangement.md)　作詞、歌詞の保持、デュエット、尺、インスト。[Flashの制御](references/controls.md)　設定、ABC、プラン、生成結果の修正。
 - 近い作例が必要なら[公式200例の索引](references/examples.tsv)をstyle、family、言語で検索。ja は065〜074、instrumental は161〜200。section samples は重複を省いた抜粋。原文が必要な場合だけ[公式JSON](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/acemusic/data/examples.json)の該当IDを確認。line は取得時の行番号。歌詞は転用しない。索引や資料の候補から学習範囲や再現性を断定しない。

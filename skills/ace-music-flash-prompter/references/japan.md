@@ -117,3 +117,26 @@
 |藤井風を入口に|syncopated piano, flexible soul phrasing|歌の休符に鍵盤が和音を返す|
 |Vaundyを入口に|rubbery bass hook, dry guitar chops|低音の反復を残しサビの声を重ねる|
 |Official髭男dismを入口に|bright piano accents, soaring tenor|上昇する旋律の下でコードを細かく動かす|
+
+## ネット発のJ-POP、歌い手、VTuber
+
+YouTube、ニコニコ、ショート動画、ホロライブ、にじさんじは選曲の入口。曲や時期を優先し、声の演技、言葉の密度、伴奏の休み方を一つずつ決める。表はオリジナル曲に応用する編曲案。人名、作品名、活動媒体、再生数はCaptionに入れない。
+
+|参考にする作品・歌い手|演奏と歌の設計|英語の歌唱指定例|
+|---|---|---|
+|[P丸様。「シル・ヴ・プレジデント」](https://www.youtube.com/watch?v=3V9952osjnc)|冒頭に短い歌、芝居がかった宣言、細かく刻むメロディー。伴奏の切れ目からサビへ。|A bright high voice switches from mock-serious rapid speech to sweet melodic lines, repeating the first syllable on the pickup.|
+|[ななひら・かめりあ](https://ototoy.jp/feature/20160321)|高速のキックに短い合いの手。主旋律と効果音の隙間に返答を置く。|A high animated lead fires off precise syllables with tiny shouted answers in the gaps.|
+|[星街すいせい「ビビデバ」](https://www.billboard-japan.com/special/detail/4429)|跳ねる短いフレーズから音を伸ばすサビへ。声の芯は残す。|A focused midrange voice articulates quick offbeat phrases and holds the chorus notes firmly.|
+|[常闇トワ「ライメイ」](https://hololive.hololivepro.com/music/257/)|中低域のざらつきとギターの刻み。サビで両方の音を長くする。|A low, slightly husky lead rises into a clear sustained chorus above the guitars.|
+|[森カリオペ](https://www.universal-music.co.jp/mori-calliope/biography/)|低いラップと旋律の交替。日英の切り替えは歌詞にある場合のみ。|A low rhythmic rap locks to the snare before switching to a smoothly sung refrain.|
+|[戌亥とこ・町田ちまのNornis作品](https://www.nornis.com/profile/)|一人ずつ主旋律を渡し、サビで中低域と高域を重ねる。|Two contrasting female voices trade solo lines, a warm low register below a clear high harmony in the refrain.|
+|[渡会雲雀](https://qjweb.jp/feature/143216/)|客席への呼びかけが入る余白と、母音を長く飛ばす歌。|An energetic male lead projects clear, ringing vowels over the band and leaves space for crowd responses.|
+|[こっちのけんと](https://www.youtube.com/channel/UC1laSZHo_6VBXU9FmfGNwFA)|アカペラの発想でリズムを刻む声を重ね、間を置いて全員で戻る。|A close lead stacks its own syllabic backing harmonies into a rhythmic answer.|
+|[ボカロPと歌い手から広がる曲](https://www.billboard-japan.com/special/detail/2954/)|ピアノの短い反復と密な言葉を並走させ、サビで母音を広げる。|A clear solo voice connects dense syllables in one breath and opens into a lyrical high refrain.|
+|[えなこ feat. P丸様。のアニメOP参加例](https://pmarusama.com/posts/20221216/)|二人の温度差を先に描き、サビだけ同じ旋律にする。|Two playful voices trade short exaggerated reactions and sing the refrain together.|
+
+**P丸様。系**とだけ言われたら、短い歌い出しと芝居の切り替えを軸にする。『シル・ヴ・プレジデント』のような方向なら、たとえば次のCaptionを使える。
+
+> Playful Japanese dance pop with a high, expressive lead singing in Japanese. A short sung hook gives way to rapid mock-serious speech over bouncing bass and clipped synth hits. The backing drops out for a beat, then a repeated pickup syllable launches a bright melodic chorus with quick comic replies.
+
+提供歌詞に台詞がある場合だけその直前に [Spoken]、歌に戻る位置に [Verse] や [Chorus] を置く。歌詞保持の指定があれば語頭の反復や返事を本文に足さない。歌い切ってしまう場合はまず台詞の裏を薄くし、短い単独行で試す。歌詞なしなら音色の違う二つの楽器で掛け合いを作る。
