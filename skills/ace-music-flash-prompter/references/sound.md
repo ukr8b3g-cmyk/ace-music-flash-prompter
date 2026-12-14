@@ -95,3 +95,35 @@ Vocal Energy と Instrument Energy は依頼を読むための二つの目安。
     Instrumental liquid drum and bass with a city pop chord progression. A Rhodes plays syncopated ninth chords over rolling breaks and a smooth sub bass. The drums drop away for a short muted guitar refrain, then return under the same melody.
 
 強化依頼では、元の意図が十分なら書き換えを最小限にする。比較用には拍を保ち、例えばRhodesだけを乾いたナイロン弦に替える。
+
+## 洋楽のヒット曲を聴き分ける
+
+|狙い|Captionに使える音|展開の一例|
+|---|---|---|
+|ビーチ・ボーイズ|interwoven vocal lines, buoyant bass|別々の歌が一つの和音に集まる|
+|モンキーズ|bright beat-pop riff, tambourine|ギターの合図から全員で歌う|
+|ウォール・オブ・サウンド|layered pianos, guitars and percussion in shared reverb|厚い伴奏の上に一つの歌を通す|
+|ABBA|layered female harmonies, dancing piano|サビの最後に別の歌を重ねる|
+|カーペンターズ|warm low lead, soft orchestral backing|独唱から近いハモリへ|
+|エルトン・ジョン|rhythmic piano octaves, strong vocal pickup|ピアノが次の節を呼び込む|
+|ビー・ジーズ|high falsetto, pulsing disco bass|声を重ねてリズムを刻む|
+|シック|muted sixteenth-note guitar, active bass|低音の隙間にコードを入れる|
+|ドナ・サマー|sequenced disco pulse, sustained vocal|無機的な拍に長い声を重ねる|
+|TOTO|precise shuffle, layered keyboards|サビでギターの和音を広げる|
+|ボズ・スキャッグス|smooth soul phrasing, relaxed groove|少し遅れて言葉を置く|
+|クリストファー・クロス|airy tenor, floating electric piano|弦を加えて開放感を作る|
+|スティーリー・ダン|extended chords, understated studio groove|短い管の返しを挟む|
+|ドゥービー・ブラザーズ|syncopated piano, rich vocal harmonies|鍵盤のリフを歌の下でも続ける|
+|マイケル・ジャクソン|percussive vocal accents, locked bass and kick|短い息と休符で拍を強める|
+|マドンナ|bright club synths, direct vocal hook|サビ後に短いダンスブレイク|
+|ヒューイ・ルイス|punchy horns, bluesy pop vocal|ブラスが歌の最後に応える|
+|ブライアン・アダムス|raspy lead, open guitar chords|サビで全員の拍を揃える|
+|ニューロマンティック／デュラン・デュラン|mobile bass, glossy sequencers|生の低音をシンセの上で動かす|
+|カルチャー・クラブ|gentle offbeat chords, soulful pop lead|合いの手を入れて軽く跳ねる|
+|a-ha|bright synth motif, leaping falsetto|低い節から裏声へ跳躍|
+|ペット・ショップ・ボーイズ|cool spoken verse, orchestral synths|歌を抑えたまま伴奏を広げる|
+|映画主題歌／ケニー・ロギンス、サバイバー|driving eighth notes, triumphant hook|場面転換に短いリフを戻す|
+|90年代バラード／マライア、セリーヌ|long held notes, controlled vocal runs|最後のサビだけ装飾を増やす|
+|バックストリート・ボーイズ、スパイス・ガールズ|alternating leads, tight pop chorus|声を順に渡しフックで合流|
+|ブリトニー、アヴリルを入口に|clipped pop phrasing, punchy backbeat|機械的な拍か歪んだギターを選ぶ|
+|ブルーノ・マーズ、デュア・リパ、The Weeknd周辺|retro dance bass, modern tight low end|リズムを残して声だけ抜く|

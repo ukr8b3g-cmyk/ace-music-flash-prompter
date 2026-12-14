@@ -2,11 +2,20 @@
 
 # ACE Music Flash Prompter
 
-「サビで急に音が大きくなる。でも、歌っている人は相変わらずぼそぼそしている」
+[ACE Music V1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) 向けの音楽生成プロンプトを作成・調整する、LLM用のスキルです。
 
-こんな言い方から、[ACE Music V1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) の **Caption** に貼れる英語の曲調説明を作るCodex用スキルです。手持ちの歌詞に曲の長さを添えると、原文を残して構成タグを加えた **Lyrics** も作れます。
+作りたい曲のジャンルや雰囲気、参考にしたいアーティスト、楽器編成、歌唱スタイルなどを伝えると、英語の曲調説明 **Caption** と、歌詞や曲の構成を記した **Lyrics** を作成できます。
 
-幅広いジャンルに使えます。なかでも、日本の音楽とロックは、同じジャンルの中で何を聴かせたいかまで掘り下げました。たとえば昭和のアイドル歌謡なら、素朴な歌声の合間に生バンドの管楽器が応え、間奏では弦が前奏の旋律を拾う。そんな伴奏の面白さも言葉にできます。
+[公式プロンプトガイド](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/PROMPTING.md)と公開作例をベースに、幅広いジャンルに対応しています。特に日本のポピュラー音楽と欧米のロック・ポップスに力を入れています。
+
+- **日本のポピュラー音楽**　J-POP、J-ROCK、ニューミュージック、シティポップ、昭和歌謡、アイドル、アニメソング
+- **欧米のロック・ポップス**　1960年代以降のロック、ハードロック、パンク、ニューウェーヴ、オルタナティブロック、グランジ、MTV時代のポップス
+- **ジャンルを横断する音楽**　ファンク、ソウル、ヒップホップ、R&B、ジャズ、ミクスチャーロック
+- **電子音楽・インストゥルメンタル**　エレクトロニカ、アンビエント、EDM、Kawaii Future Bass、ゲーム音楽、映画音楽
+
+同じジャンルでも、年代、楽器編成、奏法、録音の質感によって異なる特徴をプロンプトに反映できます。たとえば、70年代のニューミュージックを現代のクリアな録音で、といった組み合わせも指定できます。
+
+新しく作詞するほか、手持ちの歌詞を維持しながら、指定した曲の長さに合わせて Verse、Chorus、Bridge、Guitar Solo などの構成タグを追加できます。
 
 ## 使ってみる
 
@@ -24,32 +33,32 @@ Upbeat mid-80s American dance-pop with a playful English lead vocal. A springy s
 
 ## 自分の歌詞を120秒の曲にする
 
-> Dinosaur Jr.を参考に、哀愁のある轟音トリオ。120秒。声は10/100、演奏は100/100。サビでも声を張らず、最後のギターソロを一番の聴きどころに。下の歌詞は変えず、構成タグだけ足して。
+> 120秒のギターロック。声は40/100、演奏は90/100。サビで伴奏を広げて、最後のギターソロを一番の聴きどころに。下の歌詞は変えず、構成タグだけ足して。
 
-この依頼の下に歌詞を貼ります。参考名は歌い方や奏法に置き換えます。次は短いオリジナル歌詞を使った出力例です。
+この依頼の下に歌詞を貼ります。次は短いオリジナル歌詞を使った出力例です。
 
 **Caption**
 
 ```text
-A dry, slightly nasal Japanese vocal half-sings a wistful tune just above a mumble. The voice stays conversational through the chorus while one biting fuzz guitar and live drums surge around it. The bass fills out the chords as the guitar takes the vocal melody into a long closing solo. Slow bends spill into feedback.
+Melodic guitar rock with a warm, steady lead vocal in Japanese. The singer maintains the same gentle delivery as the fuzz guitar opens into broad chords and the drums switch to crashing cymbals. The bass fills out the chords as the guitar takes the vocal melody into a long closing solo. Slow bends spill into feedback.
 ```
 
 **Lyrics**
 
 ```text
 [Intro - Fuzz Guitar]
-[Verse - Half-Sung Drawl]
+[Verse - Warm Lead]
 引っ越しの朝に
 アンプだけ残した
 
-[Chorus - Same Quiet Voice, Full Band]
+[Chorus - Steady Vocal, Full Band]
 もう一度だけ
 この部屋を鳴らそう
 [Extended Guitar Solo]
 [Outro - Feedback]
 ```
 
-**声と楽器の勢いは別々に指定できます。** 上の例では、サビの高揚感をギターとドラムが作り、歌声は最後まで普段の話し声に近いままです。逆に「ピアノは静かに、声だけ力強く」でも構いません。数字はLLMが演奏の言葉に変換する目安です。
+**声と楽器の勢いは別々に指定できます。** 上の例では、サビの高揚感をギターとドラムが作り、歌声は穏やかなままです。逆に「ピアノは静かに、声だけ力強く」でも構いません。数字はLLMが演奏の言葉に変換する目安です。
 
 120 BPM、4/4なら120秒は60小節相当です。最後の16小節をソロ、4小節を余韻にすれば、ソロは約80秒地点から始まる計算です。秒数は生成側にも設定してください。実際の尺やタグの位置、声質、楽器の再現には幅があります。
 
@@ -65,12 +74,14 @@ A dry, slightly nasal Japanese vocal half-sings a wistful tune just above a mumb
 
 |資料|編曲例|聴きどころ|
 |---|---:|---|
-|[ポップスと一般ジャンル](skills/ace-music-flash-prompter/references/sound.md)|43|MTV時代のダンスポップ、AOR、ジャズ、カントリー、ブルース、ラテン、クラシック。踊れる低音と甘いハモリを選び分ける|
-|[日本の音楽](skills/ace-music-flash-prompter/references/japan.md)|38|昭和歌謡、演歌、ニューミュージック、シティポップ、J-POP、邦楽ロック、アニメの劇中バンド。津軽三味線の強い撥と小唄の爪弾きも書き分ける|
-|[ギターとバンド](skills/ace-music-flash-prompter/references/rock.md)|27|60年代のサイケからパンク、グランジ、シューゲイザー、メタル、ミクスチャーへ。歌のフック、音程の濁り、長いソロのどれを前に出すか|
-|[ビートと電子音](skills/ace-music-flash-prompter/references/beats.md)|34|R&B、ラップ、ジャズヒップホップ、ハウス、エレクトロニカ、アンビエント、ゲーム音楽。拍を緩めてもピアノの音は澄んだままにできる|
+|[ポップスと一般ジャンル](skills/ace-music-flash-prompter/references/sound.md)|70|MTV時代のダンスポップ、AOR、ジャズ、カントリー、ブルース、ラテン、クラシック。踊れる低音と甘いハモリを選び分ける|
+|[日本の音楽](skills/ace-music-flash-prompter/references/japan.md)|78|昭和歌謡、演歌、ニューミュージック、シティポップ、J-POP、邦楽ロック、アニメの劇中バンド。津軽三味線の強い撥と小唄の爪弾きも書き分ける|
+|[ギターとバンド](skills/ace-music-flash-prompter/references/rock.md)|64|60年代のサイケからパンク、グランジ、シューゲイザー、メタル、ミクスチャーへ。歌のフック、音程の濁り、長いソロのどれを前に出すか|
+|[ビートと電子音](skills/ace-music-flash-prompter/references/beats.md)|55|R&B、ラップ、ジャズヒップホップ、ハウス、エレクトロニカ、アンビエント、ゲーム音楽。拍を緩めてもピアノの音は澄んだままにできる|
 
-**編曲例142項目**は、組み合わせて使えるアイデアです。掲載外のスタイルも頼めます。「シティポップのコードをドラムンベースの上に」「ラップの直後に短い叫び、サビは長く伸ばす歌」のように、どの楽器や区間に何を任せるかを伝えると、狙いが明確になります。
+[歌唱](skills/ace-music-flash-prompter/references/vocals.md)・[奏法](skills/ace-music-flash-prompter/references/instruments.md)・[年代と録音](skills/ace-music-flash-prompter/references/production.md)の資料も用意しました。参考アーティストの名前は、実際に聴かせたい音や演奏の説明に置き換えます。
+
+**編曲例267項目**は、組み合わせて使えるアイデアです。掲載外のスタイルも頼めます。「シティポップのコードをドラムンベースの上に」「ラップの直後に短い叫び、サビは長く伸ばす歌」のように、どの楽器や区間に何を任せるかを伝えると、狙いが明確になります。
 
 [スキル本体](skills/ace-music-flash-prompter/SKILL.md)から、必要に応じて[歌詞と構成](skills/ace-music-flash-prompter/references/arrangement.md)、[ComfyUIのプランとABC楽譜](skills/ace-music-flash-prompter/references/controls.md)、[公式200作例の索引](skills/ace-music-flash-prompter/references/examples.tsv)を参照します。索引は[公式データ](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/acemusic/data/examples.json)の28分類・88スタイルを収録し、構成タグは抜粋です。各ジャンルの生成精度や学習曲を示す資料ではありません。
 
@@ -78,9 +89,18 @@ A dry, slightly nasal Japanese vocal half-sings a wistful tune just above a mumb
 
 ## English
 
-**ACE Music Flash Prompter** is a Codex skill that turns a song idea into an English **Caption** for [ACE Music V1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash). Give it lyrics and a target duration and it can also prepare a separate **Lyrics** field with section tags. The skill covers a broad range of genres, with extra detail for Japanese music and rock.
+**ACE Music Flash Prompter** is an LLM skill for writing and refining prompts for [ACE Music V1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash). Describe a mood, genre, reference artist, ensemble or vocal style. The skill turns those details into a **Caption** in English and, when requested, a **Lyrics** field with words and section tags.
 
-Try describing what you want to hear in everyday language. “The chorus gets huge, but the singer still sounds like he’s talking to himself” tells the skill which part of the band should carry the change.
+The skill draws on the [official prompting guide](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/PROMPTING.md) and published examples. It covers a wide range of genres, with particular attention to Japanese popular music and Western rock and pop.
+
+- **Japanese popular music** includes J-pop, J-rock, Japanese New Music, city pop, Showa-era kayōkyoku, idol pop and anime themes.
+- **Western rock and pop** spans the 1960s onward, including hard rock, punk, new wave, alternative rock, grunge and MTV-era hits.
+- **Crossover styles** draw from funk, soul, hip-hop, R&B, jazz and rap rock.
+- **Electronic and instrumental music** includes electronica, ambient, EDM, kawaii future bass, game soundtracks and film scores.
+
+Choose the era, instruments, playing techniques and recording texture independently. For example, try a 1970s Japanese singer-songwriter arrangement with the clarity of a modern studio recording.
+
+You can request original lyrics or supply your own. Give the skill a target duration and it can preserve your lines while adding tags such as Verse, Chorus, Bridge and Guitar Solo.
 
 ### Getting started
 
@@ -98,25 +118,25 @@ Paste the result into the Caption field of your Flash workflow. You run audio ge
 
 ### Arrange your lyrics for two minutes
 
-> Use Dinosaur Jr. as a reference for a bittersweet, loud three-piece band. Aim for 120 seconds. Vocal energy 10/100, band energy 100/100. Keep the singer subdued even in the chorus. Make the closing guitar solo the high point. Preserve my words and add section tags.
+> Write a 120-second guitar rock arrangement. Vocal energy 40/100, band energy 90/100. Let the band lift the chorus. Make the closing guitar solo the high point. Preserve my words and add section tags.
 
-Paste your lyrics below the request. The skill translates the reference into performance details. Here is a short example with original lyrics.
+Paste your lyrics below the request. Here is a short example with original lyrics.
 
 **Caption**
 
 ```text
-A dry, slightly nasal English vocal half-sings a wistful tune just above a mumble. The voice stays conversational through the chorus while one biting fuzz guitar and live drums surge around it. The bass fills out the chords as the guitar takes the vocal melody into a long closing solo. Slow bends spill into feedback.
+Melodic guitar rock with a warm, steady lead vocal in English. The singer maintains the same gentle delivery as the fuzz guitar opens into broad chords and the drums switch to crashing cymbals. The bass fills out the chords as the guitar takes the vocal melody into a long closing solo. Slow bends spill into feedback.
 ```
 
 **Lyrics**
 
 ```text
 [Intro - Fuzz Guitar]
-[Verse - Half-Sung Drawl]
+[Verse - Warm Lead]
 Moving day at sunrise
 Just the amp left on the floor
 
-[Chorus - Same Quiet Voice, Full Band]
+[Chorus - Steady Vocal, Full Band]
 One more time
 Let me hear this room roar
 [Extended Guitar Solo]
@@ -139,11 +159,13 @@ At 120 BPM in 4/4, two minutes gives you 60 bars. Reserving 16 bars for the solo
 
 |Reference|Ideas|What to listen for|
 |---|---:|---|
-|[Pop and other genres](skills/ace-music-flash-prompter/references/sound.md)|43|MTV-era dance-pop, soft rock, jazz, country, blues, Latin styles and classical music. Choose a danceable bass line or close vocal harmonies.|
-|[Japanese music](skills/ace-music-flash-prompter/references/japan.md)|38|Showa-era pop, enka, New Music, city pop, J-pop, Japanese rock and anime bands. Contrast forceful Tsugaru shamisen strokes with gentle kouta fingerpicking.|
-|[Guitars and bands](skills/ace-music-flash-prompter/references/rock.md)|27|Psychedelia, punk, grunge, shoegaze, metal and rap rock. Decide whether the listener remembers the sung hook, the clash of guitar notes or the closing solo.|
-|[Beats and electronics](skills/ace-music-flash-prompter/references/beats.md)|34|R&B, rap, jazz hip-hop, house, electronica, ambient and game scores. Keep the groove loose while preserving a clear piano sound.|
+|[Pop and other genres](skills/ace-music-flash-prompter/references/sound.md)|70|MTV-era dance-pop, soft rock, jazz, country, blues, Latin styles and classical music. Choose a danceable bass line or close vocal harmonies.|
+|[Japanese music](skills/ace-music-flash-prompter/references/japan.md)|78|Showa-era pop, enka, New Music, city pop, J-pop, Japanese rock and anime bands. Contrast forceful Tsugaru shamisen strokes with gentle kouta fingerpicking.|
+|[Guitars and bands](skills/ace-music-flash-prompter/references/rock.md)|64|Psychedelia, punk, grunge, shoegaze, metal and rap rock. Decide whether the listener remembers the sung hook, the clash of guitar notes or the closing solo.|
+|[Beats and electronics](skills/ace-music-flash-prompter/references/beats.md)|55|R&B, rap, jazz hip-hop, house, electronica, ambient and game scores. Keep the groove loose while preserving a clear piano sound.|
 
-The **142 arrangement ideas** are starting points. Try a style outside the tables, blend city pop chords with drum and bass, or switch from tightly phrased rap to a sustained sung chorus.
+Explore [vocals](skills/ace-music-flash-prompter/references/vocals.md), [playing techniques](skills/ace-music-flash-prompter/references/instruments.md) and [eras and production](skills/ace-music-flash-prompter/references/production.md). The skill translates artist references into descriptions of the sounds and performances you want to hear.
+
+The **267 arrangement ideas** are starting points. Try a style outside the tables, blend city pop chords with drum and bass, or switch from tightly phrased rap to a sustained sung chorus.
 
 The [skill](skills/ace-music-flash-prompter/SKILL.md) consults [lyrics and arrangement](skills/ace-music-flash-prompter/references/arrangement.md), [ComfyUI plans and ABC notation](skills/ace-music-flash-prompter/references/controls.md) and an [index of 200 official examples](skills/ace-music-flash-prompter/references/examples.tsv) as needed. The index covers 28 families and 88 style labels from the [official examples](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/acemusic/data/examples.json) and includes selected section tags. These counts describe the references. They do not measure generation quality or establish what music the model trained on.

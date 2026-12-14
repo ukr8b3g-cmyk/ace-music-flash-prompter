@@ -57,3 +57,50 @@
     Melodic 90s alternative rock trio with one biting fuzz guitar, chordal bass and steady live drums. A weary English vocal carries a wistful falling hook. The voice drops out. The guitar takes that hook into a long closing solo, stretching high bends into ragged feedback.
 
 ソロを主役にしたいとき、最後に大サビを自動追加しない。歌を主役に替えるなら後半だけを The voice repeats that hook in a huge closing chorus over broad distorted chords. にする。
+
+## 英米のギターとリズム隊
+
+|狙い|Captionに使える音|展開の一例|
+|---|---|---|
+|ブルースロック／Clapton|singing bends, organ bed|一音の揺れに鍵盤が応える|
+|サイケ／Hendrix|wah accents, feedback swells|コードの合間から単音が飛び出す|
+|Led Zeppelin周辺|heavy room drums, acoustic interlude|静かな弦から広いドラムへ|
+|Black Sabbath周辺|slow low riff, ominous intervals|休符の後で低音が戻る|
+|AC/DC周辺|two dry rhythm guitars|左右の休符をずらす|
+|Queen周辺|stacked harmonies, orchestral guitar lines|声の旋律をギター合奏へ|
+|Bowie周辺|theatrical phrasing, glam stomp|節ごとに声の表情を替える|
+|Talking Heads周辺|interlocking funk loops, clipped speech|反復する楽器を順に足す|
+|R.E.M.、The Smiths周辺|chiming arpeggios, melodic counterbass|声の裏で高音弦を鳴らし続ける|
+|Hüsker Dü、The Replacements周辺|ragged punk chords, tuneful refrain|荒い刻みから合唱に開く|
+|Soundgarden周辺|uneven riff cycle, soaring lead|変則的な反復を歌がまたぐ|
+|Pearl Jam周辺|deep resonant lead, twin guitar interplay|片方がコードを残し片方が歌う|
+|Alice in Chains周辺|dark parallel vocal harmonies, heavy riff|二声の濁りを長く保つ|
+|Pavement、Sebadoh周辺|loose guitar timing, dry offhand vocal|少しずれたまま短いフックへ|
+|Slowdive、Ride周辺|layered delay trails, ringing chords|残響からドラムの輪郭を出す|
+|Cocteau Twins周辺|wordless vowel melody, luminous guitar|母音を重ねて和音を作る|
+|マッドチェスター／Stone Roses、Happy Mondays|shuffling dance beat, looping guitar|一定の拍の上でリフを変奏|
+|Oasis、Blur、Pulp周辺|singalong refrain, conversational verse|語り口から大きな合唱へ|
+|Radiohead周辺|uneven electronic pulse, suspended chords|生ドラムが別の拍を重ねる|
+|Beck周辺|cut-up samples, dry acoustic riff|短い編集で場面転換|
+|Kyuss、Queens of the Stone Age周辺|low sludgy riff, hypnotic groove|低い反復に高い単音を重ねる|
+|Fugazi、At the Drive-In周辺|angular guitars, abrupt stops|低音だけ残し一斉に戻る|
+|Nine Inch Nails周辺|machine pulse, distorted textures|音の層を足し突然切る|
+|The Strokes、The White Stripes周辺|dry garage riff, lean drums|短い単音の反復を前に出す|
+
+## 日本のライブバンド
+
+|狙い|Captionに使える音|展開の一例|
+|---|---|---|
+|THE BLUE HEARTS、THE STAR CLUB周辺|straight punk beat, shouted refrain|一節だけ全員で歌う|
+|ミッシェル、The Birthday周辺|cutting guitar chops, rasping lead|細かい刻みを急停止|
+|BLANKEY JET CITY周辺|slapping upright bass, wiry guitar|低音の跳ねを独奏へつなぐ|
+|ゆらゆら帝国、裸のラリーズ周辺|hypnotic bass, drifting feedback|一定の低音の上で歪みを変える|
+|NUMBER GIRL、bloodthirsty butchers周辺|disjointed chords, surging bass|歌の切れ目で轟音を広げる|
+|アジカン、くるり周辺|open-string riff, melodic counterline|歌の終わりにリフを戻す|
+|eastern youth、ELLEGARDEN、Hi-STANDARD周辺|urgent melodic punk, ringing octaves|速い拍を保ち旋律を伸ばす|
+|tricot、toe、MONO、LITE周辺|interlocking figures, shifting downbeats|ずれた反復が同じ一拍に集まる|
+|Dragon Ash、RIZE、スケボーキング周辺|live bass, turntable cuts, traded rap lines|ビートを切って低いリフへ|
+|マキシマム ザ ホルモン、SiM周辺|harsh bursts, bouncing offbeats|声色と拍を同時に替える|
+|サカナクション、フジファブリック周辺|dance pulse, live guitar ostinato|シンセからギターへ主題を渡す|
+|きのこ帝国、羊文学周辺|clear lead over blooming distortion|歌の距離を保ち歪みだけ拡大|
+|チャットモンチー、SHISHAMO、Hump Back周辺|lean trio, conversational Japanese verse|歌とベースの交互の返しから全奏へ|

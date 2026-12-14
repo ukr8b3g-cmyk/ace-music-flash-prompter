@@ -55,3 +55,29 @@
 「可愛い電子音。声ネタもなし」
 
     Instrumental kawaii future bass. A toy bell plays a skipping melody over bouncy drums and soft sub bass. At the drop, wide synth chords swell back between the kicks and lift the bell melody.
+
+## ソウル、ファンク、ビートの系譜
+
+|狙い|Captionに使える音|展開の一例|
+|---|---|---|
+|モータウン／Supremes|tambourine backbeat, melodic bass|独唱に短い応答を挟む|
+|Marvin Gaye|layered intimate leads, rolling percussion|同じ声で対話する|
+|Aretha Franklin|gospel piano, forceful soul lead|歌の終わりに合唱を重ねる|
+|Otis Redding|grainy pleading voice, compact horns|声の隙間で管が鳴る|
+|James Brown|strong downbeat, interlocking short riffs|全員で一拍目を強調|
+|Sly & the Family Stone|shared lead voices, popping bass|異なる声が一行ずつ交代|
+|Pファンク／Parliament|rubbery synth bass, group chants|低い反復に声を積む|
+|Funkadelic|psychedelic guitar, slow funk vamp|長い音と間で熱量を上げる|
+|Stevie Wonder|syncopated clavinet, fluid soul vocal|鍵盤の刻みに歌を絡ませる|
+|Curtis Mayfield|high soft falsetto, cinematic strings|細い歌に弦が応える|
+|ミネアポリス／Prince|dry drum machine, sharp synth brass|ギターと鍵盤を交互に切る|
+|Herbie Hancock|electric jazz chords, repeating funk bass|低音を保ち鍵盤だけ自由に動く|
+|D’Angelo、Erykah Badu|late snare, floating vocal phrases|歌と拍のずれを保つ|
+|Teddy Riley|swinging programmed drums, clipped chords|三連の跳ねから斉唱へ|
+|A Tribe Called Quest、De La Soul|jazzy loop, conversational rap exchange|同じループに違うフロウを重ねる|
+|Dr. Dre、Snoop Dogg|slow rolling bass, gliding high synth|低音の間にゆったり言葉を置く|
+|Nujabes周辺|clear piano loop, lyrical flute|澄んだ楽器の返しで旋律を広げる|
+|J Dilla周辺|loose kick placement, chopped chords|サンプルの切れ目を拍からずらす|
+|スチャダラパー|playful Japanese rap, sparse sampled beat|会話の間をビートに残す|
+|RHYMESTER、ZORN周辺|clear Japanese cadences, grounded backbeat|韻の着地で一度低音を抜く|
+|電気グルーヴ周辺|repetitive techno groove, deadpan spoken hook|反復に短い声を一度差し込む|

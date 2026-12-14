@@ -62,3 +62,58 @@
 |90年代アニメ主題歌|melodic Japanese pop rock, bright synth strings, picked bass|最後のサビで弦がギターの動機を引き取る|
 
 アニメ・映画は媒体。OPなら冒頭の短い主題、EDなら声が消えた後の余韻、劇中歌なら演奏人数など、場面に必要な特徴を元の曲調に加える。
+
+## 歌謡からニューミュージックへ
+
+|狙い|Captionに使える音|展開の一例|
+|---|---|---|
+|ブギ歌謡／笠置シヅ子|rolling boogie piano, swinging horns|跳ねる歌に全奏が返す|
+|ジャズ歌謡／美空ひばり|swinging brushwork, elastic phrasing|拍をまたいで語尾を伸ばす|
+|60年代和製ポップス／坂本九|pentatonic hook, small vocal catches|音の跳躍に一瞬声を引っかける|
+|双子デュオ／ザ・ピーナッツ|close two-part harmony, Latin percussion|斉唱から上下に開く|
+|GSのバラード／ザ・タイガース|string-backed beat ballad|短いギターの合図で弦が入る|
+|GSのダンス曲／ザ・スパイダース|organ riff, stomping beat|掛け声で全員が止まる|
+|はっぴいえんど周辺|loose country-rock groove, slide fills|日本語の切れ目をギターが拾う|
+|サディスティック・ミカ・バンド周辺|funky rock riff, playful unison|途中で拍の重心を変える|
+|弾き語り／吉田拓郎|percussive strumming, speech-like verse|長い一文を一息に運ぶ|
+|井上陽水を入口に|floating high voice, minor-key acoustic figure|語尾だけ宙に残す|
+|かぐや姫を入口に|fingerpicked folk trio, soft harmonies|最後の行で声が重なる|
+|荒井由実を入口に|piano-led pop, descending inner voices|歌の下で和音が少しずつ動く|
+|オフコースを入口に|high clear lead, sustained vocal chords|主旋律の下に声を積む|
+|チューリップを入口に|piano pickup, bright group harmonies|ピアノの旋律を全員で歌う|
+
+## スタジオポップとテレビの歌
+
+|狙い|Captionに使える音|展開の一例|
+|---|---|---|
+|ナイアガラ系／大瀧詠一|layered percussion, echoing pop orchestra|歌の後ろに音の層を重ねる|
+|杉真理を入口に|jangling guitars, sunny vocal stacks|短い転調からハモリに戻る|
+|山下達郎を入口に|interlocked funk guitars, multitracked voices|一人の声を幾重にも重ねる|
+|竹内まりやを入口に|warm conversational lead, polished backbeat|言葉の終わりをコーラスが包む|
+|大貫妙子を入口に|delicate voice, chamber pop woodwinds|管の対旋律を短く挟む|
+|杏里を入口に|gliding bass, breezy disco strings|サビで低音がオクターブを跳ぶ|
+|YMO周辺|precise synth ostinato, live drum fills|反復に生のフィルを差す|
+|プラスチックス周辺|angular toy synths, clipped group chants|短い声で機械の拍に応える|
+|松田聖子を入口に|airy high notes, bright orchestral pop|弱い出だしから母音を開く|
+|中森明菜を入口に|dark low register, dramatic string hits|低い節を保ち伴奏で緊張を上げる|
+|REBECCAを入口に|bright belted hook, pulsing keyboards|鍵盤の反復を高い声が越える|
+|佐野元春を入口に|fast conversational phrasing, street-rock piano|語数の多い節から短い合唱へ|
+
+## 90年代以降のヒット曲
+
+|狙い|Captionに使える音|展開の一例|
+|---|---|---|
+|DREAMS COME TRUEを入口に|agile soul vocal, melodic electric bass|声と低音が別々に跳ねる|
+|Mr.Childrenを入口に|restrained verse, climbing pop-rock melody|サビ前に音域を段階的に広げる|
+|スピッツを入口に|clear high tenor, bright arpeggios|軽い声の下でギターを歪ませる|
+|ビーイング系／B'z|hard rock guitar, compact pop hook|歌の休符を速いリードで埋める|
+|ZARD、WANDS周辺|driving eighth notes, sustained chorus melody|短い前奏からサビの旋律を予告|
+|小室系／TM NETWORK、TRF、globe|sequenced bass, rave piano, high chorus|ラップと高音の歌を交代|
+|国内R&B／久保田利伸、MISIA|syncopated soul phrasing, layered responses|節の最後だけ細かく装飾|
+|宇多田ヒカルを入口に|intimate layered vocals, sparse R&B beat|リズムの裏から歌い始める|
+|aiko、椎名林檎、東京事変を入口に|chromatic vocal turns, moving bass|旋律と低音が逆方向へ進む|
+|浜崎あゆみを入口に|electronic build, long dramatic refrain|細かな拍を抜いて一声だけ残す|
+|米津玄師を入口に|angular vocal leaps, clipped electronic beat|細かく刻む節から音域の広いフックへ|
+|藤井風を入口に|syncopated piano, flexible soul phrasing|歌の休符に鍵盤が和音を返す|
+|Vaundyを入口に|rubbery bass hook, dry guitar chops|低音の反復を残しサビの声を重ねる|
+|Official髭男dismを入口に|bright piano accents, soaring tenor|上昇する旋律の下でコードを細かく動かす|
